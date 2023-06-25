@@ -1,4 +1,4 @@
-Documentation for version 1.0.0.
+Documentation for version 1.1.0.
 
 ### Requirements
 
