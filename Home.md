@@ -1,4 +1,4 @@
-Documentation for version 1.1.0.
+Documentation for version 2.0.0.
 
 ### Requirements
 
@@ -11,9 +11,11 @@ Version | Requirements
 Image | Name | Internal ID
 --- | --- | ---
 ![](img/chebgonaz_swordinthestone.png) | Sword in the Stone | `ChebGonaz_SwordInTheStone`
+![](img/chebgonaz_statueofapollo.png) | Statue of Apollo | `ChebGonaz_StatueOfApollo`
 
 ## Items
 
 Image | Name | Internal ID
 --- | --- | ---
 ![](img/chebgonaz_excalibur_icon.png) | [Excalibur](wiki/Excalibur) | `ChebGonaz_Excalibur`
+![](img/bow_of_apollo_icon.png) | [Bow of Apollo](wiki/BowOfApollo) | `ChebGonaz_BowOfApollo`
