@@ -10,6 +10,26 @@
 | `FireDamage` | Bow's base fire damage value. | `Setting type: Single` | `Default value: 40` |
 | `BonusPiercingDamagePerLevel` | Bow's piercing damage increase per level. | `Setting type: Single` | `Default value: 10` |
 | `BonusFireDamagePerLevel` | Bow's fire damage increase per level. | `Setting type: Single` | `Default value: 0` |
+| `RemoveProjectileGravity` | Remove projectile gravity for projectiles leaving the bow so that an arrow flights straight and true. | `Setting type: Boolean` | `Default value: true` |
+
+## BladeOfOlympusItem (Server Synced)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `CraftingStation` | Crafting station where it's available | `Setting type: CraftingTable` | `Default value: BlackForge` |
+| `CraftingStationLevel` | Crafting station level required to craft | `Setting type: Int32` | `Default value: 1` |
+| `CraftingCosts` | Materials needed to craft it. None or Blank will use Default settings. | `Setting type: String` | `Default value: Flametal:20,Silver:20,BlackMetal:20,FineWood:20` |
+| `CraftingWeatherCondition` | The weather event required to forge the blade. Set to None to craft under any weather conditions. | `Setting type: Env` | `Default value: Nofogts` |
+| `Knockback` | BladeOfOlympus's base knockback value. | `Setting type: Single` | `Default value: 50` |
+| `BackstabBonus` | BladeOfOlympus's base backstab value. | `Setting type: Single` | `Default value: 3` |
+| `SlashDamage` | BladeOfOlympus's base slash damage value. | `Setting type: Single` | `Default value: 100` |
+| `LightningDamage` | BladeOfOlympus's base spirit damage value. | `Setting type: Single` | `Default value: 50` |
+| `BonusSlashDamagePerLevel` | BladeOfOlympus's slash damage increase per level. | `Setting type: Single` | `Default value: 20` |
+| `BonusLightningDamagePerLevel` | BladeOfOlympus's spirit damage increase per level. | `Setting type: Single` | `Default value: 0` |
+| `BlockPower` | BladeOfOlympus's base blocking power. | `Setting type: Single` | `Default value: 43` |
+| `BlockPowerPerLevel` | BladeOfOlympus's blocking power increase per level. | `Setting type: Single` | `Default value: 0` |
+| `DeflectionForce` | BladeOfOlympus's base deflection force. | `Setting type: Single` | `Default value: 43` |
+| `DeflectionForcePerLevel` | BladeOfOlympus's deflection force increase per level. | `Setting type: Single` | `Default value: 0` |
 
 ## ChebsMythicalWeapons (Client)
 
@@ -46,6 +66,34 @@
 | `BlockPowerPerLevel` | Excalibur's blocking power increase per level. | `Setting type: Single` | `Default value: 0` |
 | `DeflectionForce` | Excalibur's base deflection force. | `Setting type: Single` | `Default value: 43` |
 | `DeflectionForcePerLevel` | Excalibur's deflection force increase per level. | `Setting type: Single` | `Default value: 0` |
+
+## JoyceItem (Server Synced)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `CraftingStation` | Crafting station where it's available | `Setting type: CraftingTable` | `Default value: BlackForge` |
+| `Knockback` | Joyce's base knockback value. | `Setting type: Single` | `Default value: 50` |
+| `BackstabBonus` | Joyce's base backstab value. | `Setting type: Single` | `Default value: 3` |
+| `SlashDamage` | Joyce's base slash damage value. | `Setting type: Single` | `Default value: 100` |
+| `FireDamage` | Joyce's base spirit damage value. | `Setting type: Single` | `Default value: 50` |
+| `BonusSlashDamagePerLevel` | Joyce's slash damage increase per level. | `Setting type: Single` | `Default value: 20` |
+| `BonusFireDamagePerLevel` | Joyce's spirit damage increase per level. | `Setting type: Single` | `Default value: 0` |
+| `BlockPower` | Joyce's base blocking power. | `Setting type: Single` | `Default value: 43` |
+| `BlockPowerPerLevel` | Joyce's blocking power increase per level. | `Setting type: Single` | `Default value: 0` |
+| `DeflectionForce` | Joyce's base deflection force. | `Setting type: Single` | `Default value: 43` |
+| `DeflectionForcePerLevel` | Joyce's deflection force increase per level. | `Setting type: Single` | `Default value: 0` |
+
+## MinotaurCreature (Server Synced)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `Faction` | The faction of the character. | `Setting type: Faction` | `Default value: PlainsMonsters` |
+| `SpawnChance` | The chance of spawning the creature. | `Setting type: Single` | `Default value: 1` |
+| `SpawnInterval` | The interval between creature spawns. | `Setting type: Single` | `Default value: 1` |
+| `SpawnDistance` | The distance at which the creature can spawn. | `Setting type: Single` | `Default value: 1` |
+| `MaxSpawned` | The maximum number of creatures that can be spawned. | `Setting type: Int32` | `Default value: 1` |
+| `Biome` | The biome where the creature spawns. | `Setting type: Biome` | `Default value: Plains` |
+| `Health` | The health of the creature. | `Setting type: Single` | `Default value: 2500` |
 
 ## SunArrowItem (Server Synced)
 
