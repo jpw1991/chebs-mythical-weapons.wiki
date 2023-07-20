@@ -1,4 +1,4 @@
-Documentation for version 3.0.0.
+Documentation for version 4.0.0.
 
 ### Requirements
 
@@ -20,6 +20,7 @@ Image | Name | Internal ID
 ![](img/chebgonaz_excalibur_icon.png) | [Excalibur](wiki/Excalibur) | `ChebGonaz_Excalibur`
 ![](img/bow_of_apollo_icon.png) | [Bow of Apollo](wiki/BowOfApollo) | `ChebGonaz_BowOfApollo`
 ![](img/chebgonaz_bladeofolympus_icon.png) | [Blade of Olympus](wiki/BladeOfOlympus) | `ChebGonaz_BladeOfOlympus`
+![](img/chebgonaz_bladeofolympus_icon.png) | [Greatsword of Olympus](wiki/BladeOfOlympus) | `ChebGonaz_GreatswordOfOlympus`
 ![](img/chebgonaz_joyce_icon.png) | [Joyce](wiki/Joyce) | `ChebGonaz_Joyce`
 
 ## Creatures
