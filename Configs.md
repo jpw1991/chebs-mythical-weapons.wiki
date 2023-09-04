@@ -10,7 +10,11 @@
 | `FireDamage` | Bow's base fire damage value. | `Setting type: Single` | `Default value: 40` |
 | `BonusPiercingDamagePerLevel` | Bow's piercing damage increase per level. | `Setting type: Single` | `Default value: 10` |
 | `BonusFireDamagePerLevel` | Bow's fire damage increase per level. | `Setting type: Single` | `Default value: 0` |
-| `ProjectileGravity` | Replace projectile gravity for projectiles leaving the bow to manipulate the drop. For an arrow that flies straight and true, use 0; for default arrow behaviour, use 5. | `Setting type: Single` | `Default value: 5` |
+| `ProjectileGravity` | Replace projectile gravity for projectiles leaving the bow to manipulate the drop. For an arrow that flies straight and true, use 0; for default arrow behaviour, use 5. This, along with projectile velocity, influences the drop of the arrow as it flies. | `Setting type: Single` | `Default value: 5` |
+| `ProjectileVelocity` | Bow's projectile velocity value. This is the speed of the projectile when it leaves the bow. This, along with projectile gravity, influences the drop of the arrow as it flies. | `Setting type: Single` | `Default value: 60` |
+| `ProjectileVelocityMin` | Bow's projectile velocity min value (I don't know what this does). | `Setting type: Single` | `Default value: 2` |
+| `ProjectileAccuracy` | Bow's projectile accuracy value (I don't know what this does). | `Setting type: Single` | `Default value: 0` |
+| `ProjectileAccuracyMin` | Bow's projectile accuracy min value (I don't know what this does). | `Setting type: Single` | `Default value: 20` |
 
 ## ApolloStatueLocation (Client)
 
@@ -143,3 +147,5 @@
 | `Quantity` | The amount of Sword in the Stone locations in the world. | `Setting type: Int32` | `Default value: 30` |
 | `Biome` | The biome in which a Sword in the Stone can appear. | `Setting type: Biome` | `Default value: Meadows` |
 | `SwordSkillRequired` | The sword skill required to take Excalibur out of the stone. | `Setting type: Int32` | `Default value: 100` |
+
+
