@@ -104,6 +104,7 @@
 | `BlockPowerPerLevel` | Joyce's blocking power increase per level. | `Setting type: Single` | `Default value: 0` |
 | `DeflectionForce` | Joyce's base deflection force. | `Setting type: Single` | `Default value: 43` |
 | `DeflectionForcePerLevel` | Joyce's deflection force increase per level. | `Setting type: Single` | `Default value: 0` |
+| `ToolTier` | Joyce's tool tier level (determines what can be cut eg. 4 = black metal axe). | `Setting type: Int32` | `Default value: 4` |
 
 ## MinotaurCreature (Client)
 
