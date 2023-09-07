@@ -98,8 +98,10 @@
 | `BackstabBonus` | Joyce's base backstab value. | `Setting type: Single` | `Default value: 3` |
 | `SlashDamage` | Joyce's base slash damage value. | `Setting type: Single` | `Default value: 100` |
 | `FireDamage` | Joyce's base spirit damage value. | `Setting type: Single` | `Default value: 50` |
+| `ChopDamage` | Joyce's base chop damage value. | `Setting type: Single` | `Default value: 100` |
 | `BonusSlashDamagePerLevel` | Joyce's slash damage increase per level. | `Setting type: Single` | `Default value: 20` |
 | `BonusFireDamagePerLevel` | Joyce's spirit damage increase per level. | `Setting type: Single` | `Default value: 0` |
+| `BonusChopDamagePerLevel` | Joyce's chop damage increase per level. | `Setting type: Single` | `Default value: 20` |
 | `BlockPower` | Joyce's base blocking power. | `Setting type: Single` | `Default value: 43` |
 | `BlockPowerPerLevel` | Joyce's blocking power increase per level. | `Setting type: Single` | `Default value: 0` |
 | `DeflectionForce` | Joyce's base deflection force. | `Setting type: Single` | `Default value: 43` |
